@@ -1,11 +1,24 @@
-#Eur/Doll en CFA
+"""
+euro = 655.96
+dollars = 596.04
+choix = input("Veuillez faire un choix : \n 1 - CFA en EURO \n 2 - CFA en DOLLARS : ")
 
-CFA = input("\t \nEntrez le nombre a convertir : ")
-EURO = 655.96
-DOLLARS = 596.04
-Euro_en_Cfa = EURO*int(CFA)
-Dollars_en_Cfa = DOLLARS*int(CFA)
-Diff_Eur_Doll = Euro_en_Cfa - Dollars_en_Cfa
-print("\t\n - " + CFA + " Euro est égal a : " + str(Euro_en_Cfa))
-print("\t\n - " + CFA + " Dollars est égal à " + str(Dollars_en_Cfa) + " \n")
-print("La difference entre " + str(EURO) + " EURO et " + str(DOLLARS) + " est de " + str(Diff_Eur_Doll) + "\t \n")
+while not choix.isdigit() or choix not in ("1", "2"):
+    print("Veuillez choisir un nombre entre 1 et 2")
+    choix = input(
+        "Veuillez faire un choix : \t \n 1 - pour le CFA en EURO \t \n 2 - pour CFA en DOLLARS : "
+    )
+
+if choix == "1":
+    print("Choix  1 : CFA en EURO :")
+    montant = float(input("Veuillez entrer un montant : ? "))
+    print(f"(montant) en Euro font : {montant/euro}")
+elif choix == "2":
+    print("Choix  2 : CFA en DOLLARS :")
+    montant = float(input("Veuillez entrer un montant : ? "))
+    print(f"{montant} en Euro font : {montant/dollars}")
+"""
+
+import py
+
+print(py)

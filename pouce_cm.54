@@ -1,0 +1,33 @@
+pouce = 2.54
+
+while True:
+    demande = input(
+        "\n Quelle conversion souhaites tu faire ? : \n \n \t 1 - De pouce en cm ? \n \t 2 - De cm en pouce ? "
+    )
+    if demande in ("1", "2"):
+        break
+    print("\nVeuillez entrer un nombre compris entre 1 et 2.")
+
+if demande == "1":
+    print("\nVous avez choisis la conversion de pouce en cm")
+    while True:
+        nb_a_convert = input("\nVeuillez entrer un nombre a convertir : ? \n")
+        try:
+            nb_a_convert = float(nb_a_convert)
+            break
+        except ValueError:
+            print("\nVeuillez entrer un nombre valide.")
+    pouce_vers_cm = nb_a_convert * pouce
+    print(f"{nb_a_convert} pouces correspond a {pouce_vers_cm} cm")
+
+elif demande == "2":
+    print("\nVous avez choisis la conversion du cm en pouce \n ")
+    while True:
+        nb_a_convert = input("\nVeuillez entrer un nombre a convertir : ? \n")
+        try:
+            nb_a_convert = float(nb_a_convert)
+            break
+        except ValueError:
+            print("\nVeuillez entrer un nombre valide.")
+    cm_vers_pouce = nb_a_convert / pouce
+    print(f"{nb_a_convert} cm correspond a {cm_vers_pouce} pouces ")
