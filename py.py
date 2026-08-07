@@ -186,4 +186,41 @@ for i, key in enumerate(d, 1):
     print(f"{i}  - {d[key]}")
 from collections import defaultdict
 
+
+
+import random
+from pprint import pprint
+
+print(dir(random))
+
+
+
+
+
+ch = r"C:/Users/Mr. D !/Desktop"
+coller = os.path.join(ch, "MonSIra")
+
+if os.path.exists(coller):
+    print("Il existe deja")
+else:
+    os.makedirs(coller)
+
+
+
+
+    coller = os.path.join(r"C:/Users/Mr. D !/Desktop", "MonSIra")
+
+if os.path.exists(coller):
+    print("Il existe deja")
+else:
+    os.makedirs(coller)
+
+
+
+with open(chemin, "w") as fichier:
+    ecrire = fichier.write("\nJe viens d'ajouter ce texte ")
+print(ecrire)
 """
+
+import os
+import random
